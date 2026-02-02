@@ -1,2 +1,0 @@
-# pycharm
-python with selenium
